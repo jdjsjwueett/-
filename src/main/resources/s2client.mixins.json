@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.s2client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["WorldRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
