@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "s2client",
+  "version": "${version}",
+  "name": "S2 Client",
+  "environment": "client",
+  "entrypoints": { "client": ["com.s2client.S2Client"] },
+  "mixins": ["s2client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
